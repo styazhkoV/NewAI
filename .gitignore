@@ -1,0 +1,10 @@
+﻿target/
+**/*.rs.bk
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.gguf
+*.bin
+*.log
+.env
