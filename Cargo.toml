@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "crates/syrlas_core",
+    "crates/syrlas_bridge",
+]
+resolver = "2"
+
