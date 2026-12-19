@@ -1,1 +1,2 @@
-﻿pub mod profiles;
+pub mod artifacts;
+pub mod profiles;
